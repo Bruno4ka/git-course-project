@@ -90,6 +90,7 @@ public final class Journal {
                 throw new IOException("Malformed journal entry (invalid date): " + line);
             }
 
+            // Если дата валидна, проверяем совпадает ли она с искомой
             if (line.startsWith("[" + date.toString())) {
                 result.add(line);
             }
